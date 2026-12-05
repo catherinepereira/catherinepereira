@@ -19,3 +19,7 @@
 🌈 Find all of my computer vision projects at [reflect.cv](https://reflect.cv)
 
 🧭 Learn about how they work through my [Computer Vision Explorables](https://explorable.cv)
+
+🏎️ Guess the track and year from a race photo in [F1Guessr](https://f1guessr.com)
+
+🗺️ Map public statistics across states and counties with [The United Stats](https://theunitedstats.com)
